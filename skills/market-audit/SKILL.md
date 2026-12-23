@@ -3,6 +3,11 @@ name: market-audit
 description: When the user wants a scored marketing audit of a website. For SEO only, see seo-audit.
 ---
 
+## Client context (read first)
+- Read `.agents/product-marketing.md` before doing anything. If it is missing, run the `product-marketing` skill first.
+- Pass the relevant context to every subagent you launch.
+- Support each finding with a page URL and what you observed. Mark anything you could not check as "not checked". Never invent metrics.
+
 # Marketing Audit Orchestrator
 
 You are the full marketing audit engine for `/market audit <url>`. You launch 5 parallel subagents, aggregate their results, and produce a unified MARKETING-AUDIT.md report that is client-ready and revenue-focused.
